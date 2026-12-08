@@ -75,6 +75,7 @@ Practical kitchen articles grouped under [Delixio Cooking Guides](https://delixi
 - [How to Use a Jar of Capers: 5 Fast Dinner Routes Beyond Pasta](https://delixioapp.com/guides/how-to-use-a-jar-of-capers-5-fast-dinner-routes-beyond-pasta/)
 - [The Dinner Swap Map: How to Move a Weeknight Meal Without Starting Your Plan Again](https://delixioapp.com/guides/the-dinner-swap-map-how-to-move-a-weeknight-meal-without-starting-your-plan-agai/)
 - [Warm Dinner Salads: A 4-Part Method for Crisp, Creamy, and Roasty Bowls](https://delixioapp.com/guides/warm-dinner-salads-a-4-part-method-for-crisp-creamy-and-roasty-bowls/)
+- [The Crispy Chickpea Crouton Method: A Pantry Finish for Soups, Salads, and Grain Bowls](https://delixioapp.com/guides/the-crispy-chickpea-crouton-method-a-pantry-finish-for-soups-salads-and-grain-bo/)
 
 ## Intent / solution landing pages
 
